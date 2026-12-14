@@ -1,5 +1,5 @@
 # Advent of Code 2025
-These are my scripts for the puzzles at https://adventofcode.com/2025 . Same as the previous years, I will be uploading all days that I solve with a short commentary on thought process/description. All the puzzles (so far) have been solved without looking up any hint related to the event. Note that my naming process for the input texts is input + the date. So for the first day it was input1.txt, the second day input2.txt... etc.
+These are my scripts for the puzzles at https://adventofcode.com/2025 . Same as the previous years, I will be uploading all days that I solve with a short commentary on thought process/description. All the puzzles were solved without looking up any hint related to the event and without using AI. Note that my naming process for the input texts is input + the date. So for the first day it was input1.txt, the second day input2.txt... etc.
 
 ## Day 1
 Again, the first days are generally easy, so I didn't expect much. Part 1 was about keeping track of a position, using a little modular arithmetic. Part 2 just needed to calculate the number of turns as well after each command, with some caution for edge cases to not double count or miscount.
